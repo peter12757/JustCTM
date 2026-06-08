@@ -54,6 +54,7 @@ void AddSC_instance_end_time();
 void AddSC_instance_well_of_eternity();      //CoT Well of Eternity
 void AddSC_instance_hour_of_twilight();      //CoT Hour of Twilight
 void AddSC_instance_dragon_soul();           //CoT Dragon Soul
+void AddSC_instance_ds_trash();
 void AddSC_boss_morchok();
 //void AddSC_boss_madness_of_deathwing();
 void AddSC_instance_dire_maul();             //Dire Maul

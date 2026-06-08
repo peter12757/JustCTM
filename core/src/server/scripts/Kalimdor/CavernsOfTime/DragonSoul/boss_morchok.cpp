@@ -634,7 +634,8 @@ public:
 class npc_ds_earthen_votex_vehicle : public CreatureScript
 {
 public:
-    npc_ds_earthen_votex_vehicle() : CreatureScript("npc_ds_earthen_votex_vehicle") { }
+    //npc_ds_earthen_votex_vehicle() : CreatureScript("npc_ds_earthen_votex_vehicle") { }
+ npc_ds_earthen_votex_vehicle() : CreatureScript("npc_ds_earthen_vortex_vehicle") {}
 
     struct npc_ds_earthen_votex_vehicleAI : public PassiveAI
     {

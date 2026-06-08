@@ -230,6 +230,10 @@ class TC_GAME_API UnitAI
         void AttackStartCaster(Unit* victim, float dist);
 
         SpellCastResult DoCast(uint32 spellId);
+
+        SpellCastResult DoCastRandom(uint32 spellId, float dist, bool triggered = false, int32 aura = 0,
+                                     uint32 position = 0);
+
         SpellCastResult DoCast(Unit* victim, uint32 spellId, CastSpellExtraArgs const& args = {});
         SpellCastResult DoCastSelf(uint32 spellId, CastSpellExtraArgs const& args = {}) { return DoCast(me, spellId, args); }
         SpellCastResult DoCastVictim(uint32 spellId, CastSpellExtraArgs const& args = {});
